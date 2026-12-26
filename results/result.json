@@ -1,0 +1,17 @@
+{
+ "name": "pt4s_voxel_mae",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "linear probe point mIoU (background, vehicle, pedestrian, cyclist)",
+ "value": 0.2959,
+ "chance": 0.2745,
+ "first10_loss": 0.40801,
+ "last10_loss": 0.27541,
+ "gpu_h": 0.374,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 12:24",
+ "notes": "Voxel-MAE (Hess et al. 2023): 70 % of the occupied 2 x 2 x 2 voxel blocks masked; decoder predicts occupancy, number of points and the mean offset of the masked voxels; class IoU [0.939, 0.176, 0.066, 0.002]; 12000 steps, batch 8, 3000 scans; peak VRAM 4.0 GiB; seed 777"
+}
